@@ -1,0 +1,49 @@
+{
+  "name": "retry-smart",
+  "version": "0.1.0",
+  "description": "Small, zero-dependency retry and circuit breaker for Node.js and the browser, with correct defaults: exponential backoff with a mandatory cap, jitter on by default, and an honest, well-specified contract.",
+  "type": "commonjs",
+  "main": "./src/index.js",
+  "module": "./src/index.mjs",
+  "types": "./src/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./src/index.d.ts",
+      "import": "./src/index.mjs",
+      "require": "./src/index.js"
+    }
+  },
+  "files": [
+    "src/index.js",
+    "src/index.mjs",
+    "src/index.d.ts",
+    "src/internal/"
+  ],
+  "scripts": {
+    "test": "node --test \"test/*.test.js\" \"test/*.test.mjs\"",
+    "test:coverage": "node --test --experimental-test-coverage \"test/*.test.js\" \"test/*.test.mjs\"",
+    "bench": "node test/perf.bench.js"
+  },
+  "keywords": [
+    "retry",
+    "circuit-breaker",
+    "backoff",
+    "exponential-backoff",
+    "jitter",
+    "resilience",
+    "fault-tolerance",
+    "abortsignal",
+    "zero-dependency"
+  ],
+  "license": "MIT",
+  "author": "lavibond",
+  "engines": {
+    "node": ">=20"
+  },
+  "sideEffects": false,
+  "dependencies": {},
+  "repository": {
+    "type": "git",
+    "url": ""
+  }
+}

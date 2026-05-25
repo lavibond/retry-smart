@@ -1,0 +1,13 @@
+# Тесты.
+test/
+
+# Внутренние проектные документы.
+docs/
+
+
+probe/
+
+
+*.log
+.DS_Store
+node_modules/
